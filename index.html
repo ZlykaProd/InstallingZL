@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090817">
+  <title>InstallingZL — Christmas Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora"></div>
+  <div class="snow" aria-hidden="true" id="snow"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home" aria-label="InstallingZL">
+      <span class="brand-mark">ZL</span><span>Installing<span class="brand-accent">ZL</span></span>
+      <span class="winter-tag">❄ WINTER EDITION</span>
+    </a>
+    <nav class="topnav">
+      <button class="nav-link active" data-page="home">Главная</button>
+      <button class="nav-link" data-page="catalog">Приложения</button>
+      <button class="nav-link" data-page="news">Новости</button>
+    </nav>
+    <div class="top-actions">
+      <span class="online-dot"></span><span class="online-label">Система активна</span>
+      <button class="profile-btn" id="profileBtn">Войти <span>↗</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> ТВОЯ КОЛЛЕКЦИЯ WINDOWS-ПРИЛОЖЕНИЙ</div>
+          <h1>Устанавливай.<br><span class="gradient-text">Настраивай.</span><br>Наслаждайся.</h1>
+          <p class="hero-lead">Все нужные инструменты в одном месте. Быстро, удобно и с зимним настроением.</p>
+          <div class="hero-buttons">
+            <button class="primary-btn" data-page="catalog">Открыть каталог <span>→</span></button>
+            <button class="secondary-btn" data-page="news">Что нового</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>01</strong><span>Каталог</span></div>
+            <i></i><div><strong>100%</strong><span>Удобство</span></div><i></i>
+            <div><strong>❄</strong><span>Зимняя атмосфера</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="glow-core"><div class="core-icon">✦</div><div class="core-word">INSTALLING<span>ZL</span></div><small>YOUR SOFTWARE HUB</small></div>
+          <div class="float-card card-top"><span class="mini-icon purple">✧</span><div><b>Быстрая установка</b><small>Всё под рукой</small></div><span class="check">✓</span></div>
+          <div class="float-card card-bottom"><span class="mini-icon cyan">❄</span><div><b>Зимний режим</b><small>Christmas Edition</small></div><span class="spark">✦</span></div>
+          <span class="art-snow s1">✦</span><span class="art-snow s2">❄</span><span class="art-snow s3">✧</span>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><div class="eyebrow">ПОПУЛЯРНОЕ</div><h2>Приложения недели</h2></div>
+        <button class="text-btn" data-page="catalog">Весь каталог <span>→</span></button>
+      </div>
+      <div class="app-grid" id="featuredGrid"></div>
+      <section class="winter-banner">
+        <div class="banner-snow">❄</div><div><div class="eyebrow">SPECIAL WINTER DROP</div><h2>Новый сезон — новые возможности</h2><p>Следи за обновлениями любимых инструментов в InstallingZL.</p></div>
+        <button class="secondary-btn" data-page="news">Читать новости →</button>
+      </section>
+    </section>
+
+    <section class="page" id="page-catalog">
+      <div class="page-intro"><div class="eyebrow">INSTALLINGZL / LIBRARY</div><h1>Каталог <span class="gradient-text">приложений</span></h1><p>Выбирай нужную программу и переходи к подробной информации.</p></div>
+      <div class="catalog-tools"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск приложений..."></label><span class="result-count" id="resultCount"></span></div>
+      <div class="app-grid" id="catalogGrid"></div>
+    </section>
+
+    <section class="page" id="page-details">
+      <button class="back-btn" data-page="catalog">← Назад к приложениям</button>
+      <div id="detailContent"></div>
+    </section>
+
+    <section class="page" id="page-news">
+      <div class="page-intro"><div class="eyebrow">INSTALLINGZL / UPDATES</div><h1>Новости и <span class="gradient-text">обновления</span></h1><p>Последние события и информация о приложениях.</p></div>
+      <div class="news-list" id="newsList"></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><span class="brand-mark">ZL</span> InstallingZL</div><span>© 2026 InstallingZL · Сделано с ❄ зимним настроением</span><button id="snowToggle" class="snow-toggle">❄ Снег: вкл.</button></footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <div class="login-modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <div class="brand-mark modal-mark">ZL</div><div class="eyebrow">WELCOME BACK</div><h2>С возвращением</h2><p>Войди, чтобы продолжить пользоваться InstallingZL.</p>
+      <form id="loginForm"><label>Имя пользователя<input id="loginName" autocomplete="username" placeholder="Например, PlayerZL" required></label><label>Пароль<input id="loginPassword" type="password" autocomplete="current-password" placeholder="Любой пароль для демо-входа" required></label><button class="primary-btn full" type="submit">Войти в аккаунт →</button></form>
+      <small class="demo-note">Демонстрационный интерфейс: вход работает локально в браузере и не проверяет пароль на сервере.</small>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
