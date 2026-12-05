@@ -1,98 +1,56 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090817">
-  <title>InstallingZL — Christmas Edition</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>InstallingZL — центр приложений</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="aurora"></div>
-  <div class="snow" aria-hidden="true" id="snow"></div>
+  <div class="snow" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#" data-page="home" aria-label="InstallingZL">
-      <span class="brand-mark">ZL</span><span>Installing<span class="brand-accent">ZL</span></span>
-      <span class="winter-tag">❄ WINTER EDITION</span>
-    </a>
-    <nav class="topnav">
-      <button class="nav-link active" data-page="home">Главная</button>
-      <button class="nav-link" data-page="catalog">Приложения</button>
-      <button class="nav-link" data-page="news">Новости</button>
-    </nav>
-    <div class="top-actions">
-      <span class="online-dot"></span><span class="online-label">Система активна</span>
-      <button class="profile-btn" id="profileBtn">Войти <span>↗</span></button>
-    </div>
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">ZL</span><span>Installing<span class="accent">ZL</span><small>APP CENTER</small></span></a>
+    <nav><a href="#" data-page="home" class="active">Главная</a><a href="#" data-page="catalog">Приложения</a><a href="#" data-page="news">Новости</a></nav>
+    <button class="user-btn" id="loginBtn">Войти <span>↗</span></button>
   </header>
 
   <main>
-    <section class="page active" id="page-home">
+    <section class="page active" id="home">
       <div class="hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> ТВОЯ КОЛЛЕКЦИЯ WINDOWS-ПРИЛОЖЕНИЙ</div>
-          <h1>Устанавливай.<br><span class="gradient-text">Настраивай.</span><br>Наслаждайся.</h1>
-          <p class="hero-lead">Все нужные инструменты в одном месте. Быстро, удобно и с зимним настроением.</p>
-          <div class="hero-buttons">
-            <button class="primary-btn" data-page="catalog">Открыть каталог <span>→</span></button>
-            <button class="secondary-btn" data-page="news">Что нового</button>
-          </div>
-          <div class="hero-stats">
-            <div><strong>01</strong><span>Каталог</span></div>
-            <i></i><div><strong>100%</strong><span>Удобство</span></div><i></i>
-            <div><strong>❄</strong><span>Зимняя атмосфера</span></div>
-          </div>
+          <div class="eyebrow"><i></i> ЦЕНТР ПРИЛОЖЕНИЙ ZL</div>
+          <h1>Твои инструменты.<br><span>Твои правила.</span></h1>
+          <p>Удобное место для загрузки приложений, полезных файлов и обновлений от ZL.</p>
+          <div class="hero-actions"><button class="primary" data-go="catalog">Открыть каталог <b>→</b></button><button class="ghost" data-go="news">Что нового</button></div>
+          <div class="hero-meta"><span><b>01</b> приложение</span><span><b>V3</b> актуальная версия</span><span><b>100%</b> локальные файлы</span></div>
         </div>
         <div class="hero-art">
           <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="glow-core"><div class="core-icon">✦</div><div class="core-word">INSTALLING<span>ZL</span></div><small>YOUR SOFTWARE HUB</small></div>
-          <div class="float-card card-top"><span class="mini-icon purple">✧</span><div><b>Быстрая установка</b><small>Всё под рукой</small></div><span class="check">✓</span></div>
-          <div class="float-card card-bottom"><span class="mini-icon cyan">❄</span><div><b>Зимний режим</b><small>Christmas Edition</small></div><span class="spark">✦</span></div>
-          <span class="art-snow s1">✦</span><span class="art-snow s2">❄</span><span class="art-snow s3">✧</span>
+          <div class="app-window"><div class="window-head"><span></span><span></span><span></span><label>INSTALLING ZL</label></div><div class="window-body"><div class="mini-logo">ZL</div><div class="mini-line wide"></div><div class="mini-line"></div><div class="mini-card"><div class="mini-icon">✦</div><div><b>LangEditorZL</b><small>Версия 3 · Windows</small></div><span class="mini-check">✓</span></div><div class="mini-progress"><i></i></div><small class="ready">READY TO INSTALL</small></div></div>
+          <div class="float-tag tag-top">✦ ОБНОВЛЕНИЯ</div><div class="float-tag tag-bottom">WINDOWS 10 / 11</div>
         </div>
       </div>
-      <div class="section-heading">
-        <div><div class="eyebrow">ПОПУЛЯРНОЕ</div><h2>Приложения недели</h2></div>
-        <button class="text-btn" data-page="catalog">Весь каталог <span>→</span></button>
-      </div>
-      <div class="app-grid" id="featuredGrid"></div>
-      <section class="winter-banner">
-        <div class="banner-snow">❄</div><div><div class="eyebrow">SPECIAL WINTER DROP</div><h2>Новый сезон — новые возможности</h2><p>Следи за обновлениями любимых инструментов в InstallingZL.</p></div>
-        <button class="secondary-btn" data-page="news">Читать новости →</button>
-      </section>
+      <section class="section"><div class="section-heading"><div><div class="eyebrow">ПОПУЛЯРНОЕ</div><h2>Начни отсюда</h2></div><a href="#" data-page="catalog">Весь каталог →</a></div><div class="featured-card"><div class="featured-icon">⌘</div><div class="featured-info"><span class="pill">ДОСТУПНО</span><h3>LangEditorZL V3</h3><p>Редактор замен названий в игровых языковых файлах STALCRAFT. Сохраняй свой набор замен и применяй его повторно.</p><div class="chips"><span>Windows</span><span>EXE</span><span>Конфиг включён</span></div></div><button class="outline" data-go="details">Подробнее <b>→</b></button></div></section>
     </section>
 
-    <section class="page" id="page-catalog">
-      <div class="page-intro"><div class="eyebrow">INSTALLINGZL / LIBRARY</div><h1>Каталог <span class="gradient-text">приложений</span></h1><p>Выбирай нужную программу и переходи к подробной информации.</p></div>
-      <div class="catalog-tools"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск приложений..."></label><span class="result-count" id="resultCount"></span></div>
-      <div class="app-grid" id="catalogGrid"></div>
+    <section class="page" id="catalog">
+      <div class="page-title"><div class="eyebrow">БИБЛИОТЕКА ZL</div><h1>Каталог <span>приложений</span></h1><p>Выбирай нужный инструмент и скачивай файлы.</p></div>
+      <div class="catalog-tools"><input id="search" type="search" placeholder="⌕  Поиск приложений..."><span>1 приложение</span></div>
+      <div class="app-grid" id="appGrid"><article class="app-card"><div class="app-card-top"><div class="app-icon">⌘</div><span class="pill">V3 · НОВИНКА</span></div><h3>LangEditorZL</h3><p>Замена названий предметов и других текстов в lang-файле.</p><div class="card-bottom"><span>Windows · EXE</span><button data-go="details">Открыть →</button></div></article></div>
+      <div class="empty" id="empty" hidden>Ничего не найдено. Попробуй другое название.</div>
     </section>
 
-    <section class="page" id="page-details">
-      <button class="back-btn" data-page="catalog">← Назад к приложениям</button>
-      <div id="detailContent"></div>
+    <section class="page" id="details">
+      <button class="back" data-go="catalog">← Назад к каталогу</button>
+      <div class="detail-hero"><div class="detail-icon">⌘</div><div><div class="eyebrow">ПРИЛОЖЕНИЕ · WINDOWS</div><h1>LangEditorZL <span>V3</span></h1><p>Настраивай отображаемые названия через пары замен и сохраняй конфигурацию для повторного использования.</p><div class="chips"><span>Windows 10 / 11</span><span>Версия 3</span><span>JSON config</span></div></div></div>
+      <div class="detail-layout"><div class="detail-main"><h2>О приложении</h2><p>LangEditorZL помогает заменять текстовые значения в выбранном языковом файле. В комплекте лежит пример конфигурации с парами замен. Перед изменениями рекомендуется сохранять резервную копию исходного файла.</p><h2>Файлы для скачивания</h2><div class="download-row"><div class="file-icon">EXE</div><div class="file-info"><b>LangEditorZL_v3.exe</b><small>Исполняемый файл · Windows</small></div><a class="download" href="assets/downloads/LangEditorZL_v3.exe" download>Скачать ↓</a></div><div class="download-row"><div class="file-icon json">JSON</div><div class="file-info"><b>config.json</b><small>Конфигурация замен</small></div><a class="download secondary" href="assets/downloads/config.json" download>Скачать ↓</a></div></div><aside class="requirements"><h3>Информация</h3><div><small>ВЕРСИЯ</small><b>3.0</b></div><div><small>ПЛАТФОРМА</small><b>Windows</b></div><div><small>ФОРМАТ</small><b>EXE + JSON</b></div><div><small>КОНФИГУРАЦИЯ</small><b>В комплекте</b></div></aside></div>
     </section>
 
-    <section class="page" id="page-news">
-      <div class="page-intro"><div class="eyebrow">INSTALLINGZL / UPDATES</div><h1>Новости и <span class="gradient-text">обновления</span></h1><p>Последние события и информация о приложениях.</p></div>
-      <div class="news-list" id="newsList"></div>
-    </section>
+    <section class="page" id="news"><div class="page-title"><div class="eyebrow">ЛЕНТА ОБНОВЛЕНИЙ</div><h1>Новости <span>проекта</span></h1><p>Последние изменения и релизы InstallingZL.</p></div><article class="news-card"><div class="news-date">05 ДЕКАБРЯ 2026 · РЕЛИЗ</div><h2>LangEditorZL V3 уже доступен</h2><p>В каталоге опубликована третья версия приложения. Вместе с EXE-файлом доступен конфиг JSON.</p><span class="pill">ОБНОВЛЕНИЕ</span></article><article class="news-card"><div class="news-date">INSTALLINGZL</div><h2>Единый центр приложений</h2><p>Каталог собирает приложения ZL и необходимые файлы в одном месте.</p></article></section>
   </main>
 
-  <footer><div class="footer-brand"><span class="brand-mark">ZL</span> InstallingZL</div><span>© 2026 InstallingZL · Сделано с ❄ зимним настроением</span><button id="snowToggle" class="snow-toggle">❄ Снег: вкл.</button></footer>
-
-  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
-    <div class="login-modal">
-      <button class="modal-close" id="closeModal">×</button>
-      <div class="brand-mark modal-mark">ZL</div><div class="eyebrow">WELCOME BACK</div><h2>С возвращением</h2><p>Войди, чтобы продолжить пользоваться InstallingZL.</p>
-      <form id="loginForm"><label>Имя пользователя<input id="loginName" autocomplete="username" placeholder="Например, PlayerZL" required></label><label>Пароль<input id="loginPassword" type="password" autocomplete="current-password" placeholder="Любой пароль для демо-входа" required></label><button class="primary-btn full" type="submit">Войти в аккаунт →</button></form>
-      <small class="demo-note">Демонстрационный интерфейс: вход работает локально в браузере и не проверяет пароль на сервере.</small>
-    </div>
-  </div>
+  <footer><a class="brand footer-brand" href="#" data-page="home"><span class="brand-mark">ZL</span><span>Installing<span class="accent">ZL</span><small>APP CENTER</small></span></a><span>© 2026 InstallingZL</span><button id="snowToggle">❄ Снег: вкл.</button></footer>
+  <div class="modal" id="loginModal"><div class="modal-box"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">АККАУНТ ZL</div><h2>Вход в систему</h2><p>Демонстрационный интерфейс входа. Аккаунт не создаётся и данные никуда не отправляются.</p><input type="text" placeholder="Имя пользователя" disabled><button class="primary full" id="demoLogin">Продолжить демо</button></div></div>
   <div class="toast" id="toast"></div>
   <script src="app.js"></script>
-</body>
-</html>
+</body></html>
